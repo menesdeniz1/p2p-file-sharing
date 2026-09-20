@@ -58,4 +58,4 @@ def chunk_announcer():
 
 if __name__ == "__main__":
     chunk_announcer()
-write every ip adress once
+# Historical note: write every IP address once.
