@@ -2,6 +2,8 @@
 
 A Python networking coursework project exploring peer discovery and chunk-based PNG transfers. It is an educational prototype, not a secure internet-facing file-sharing service.
 
+A three-person team wrote it. According to the project report (`2204document.docx`), the repository owner implemented the discovery process (`med_discovery.py`); his teammates wrote the announcer, uploader and downloader.
+
 ## Components
 
 | File | Role |
